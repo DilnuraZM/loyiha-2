@@ -1,0 +1,46 @@
+.box1 {
+    color: brown;
+    background-color: black;
+    border: 7px green groove;
+    height: 200px;
+    width: 200px;
+    margin: 25px;
+    padding: 25px;
+
+}
+.box2 {
+      color: rgb(255, 1, 86);
+    background-color: rgb(6, 255, 193);
+    border: 7px rgb(2, 103, 255) dotted;
+    height: 200px;
+    width: 200px;
+    margin: 25px;
+    padding: 25px; 
+}
+.box3 {
+       color: rgb(3, 255, 255);
+    background-color: rgb(230, 255, 4);
+    border: 7px rgb(253, 174, 2) dashed;
+    height: 200px;
+    width: 200px;
+    margin: 25px;
+    padding: 25px;
+}
+.box4 {
+       color: rgb(250, 0, 217);
+    background-color: rgb(13, 255, 5);
+    border: 7px rgb(251, 255, 0) groove;
+    height: 200px;
+    width: 200px;
+    margin: 25px;
+    padding: 25px;
+}
+.box5 {
+       color: rgb(255, 153, 0);
+    background-color: rgb(247, 5, 5);
+    border: 7px rgb(0, 110, 255) groove;
+    height: 200px;
+    width: 200px;
+    margin: 25px;
+    padding: 25px;
+}
